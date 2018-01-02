@@ -32,4 +32,5 @@ The three classes `EditWidget`, `DataWidget` and `DiagramWidget` are providing c
 Interfaces are denoted with numbered arrows in the picture.
 
 ### Interface 1: EditWidget vs. DiagramWidget
-This interface is realized through Qt based _event mechanism_. 
+This interface is realized through Qt based _event mechanism_.
+
