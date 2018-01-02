@@ -31,7 +31,7 @@ The three classes `EditWidget`, `DataWidget` and `DiagramWidget` are providing c
 ![MVC](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/MVC_schema.png)
 Interfaces are denoted with numbered arrows in the picture.
 
-### Interface 1: EditWidget vs. DiagramWidget
+### Interface 1: EditWidget -> DiagramWidget
 This interface is realized through Qt based _event mechanism_. An event class `DiagramEvent` is declared in `CustomEvents.h`. It is based on `QEvent` class and allows to carry an aditional pieces of information. In particular the `DiagramEvent` object can provide:
 
 * **object ID** (graph/edge identification number) through the method `int DiagramEvent::itemID()`
