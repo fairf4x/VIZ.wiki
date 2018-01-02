@@ -23,5 +23,10 @@ The program does not check XML document semantics.
 The `EditWidget` class is inherited from the `QGraphicsView` class. Three specialized versions are inherited as indicated in the picture.
  ![Edit Widget inheritance](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/EditWidget_Inheritance.png)
 * `DefinitionEdit` - is specialized to allow design of _domain classes_ and _predicate symbols_ (`definitionEdit` component is instance of this class)
-* `ActionEdit` - enables design of _planning operators_
-* `TaskEdit` - enables design of _planning tasks_
+* `ActionEdit` - enables design of _planning operators_ (instantiated as `actionEdit` component)
+* `TaskEdit` - enables design of _planning tasks_ (instantiated as `taskEdit` component)
+
+The three classes `EditWidget`, `DataWidget` and `DiagramWidget` are providing core functionality. They are designed to follow [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern.
+
+![MVC](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/MVC_schema.png)
+Interfaces are denoted with numbered arrows in the picture.
