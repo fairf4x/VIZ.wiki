@@ -85,4 +85,8 @@ Each displayed object has its _unique identifier_ (unique in scope of the diagra
 * `QHash<int,Node*> DiagramWidget::dgwNodes`
 * `QHash<int,Edge*> DiagramWidget::dgwEdges`
 
+### Interface 3: DiagramWidget <- EditWidget
+Methods are summarized in the table:
+
+### Interface 4: DiagramWidget <- DataWidget
 
