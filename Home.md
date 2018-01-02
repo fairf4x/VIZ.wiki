@@ -78,4 +78,11 @@ All the changes should be propagated in the associated _View_ instance which is 
 ## Diagram Widget class
 
 This class inherits from `QGraphicsScene` and it is an implementation of the _View_. It draws diagrams and allows to export them as `.png` images.
- 
+The diagrams are composed from objects which are instances of classes `Node` (declared in `Node.h`) or `Edge` (declared in `Edge.h`).
+
+Each displayed object has its _unique identifier_ (unique in scope of the diagram) that serves as key in `QHash` containers that store all the nodes and edges in the diagram:
+
+* `QHash<int,Node*> DiagramWidget::dgwNodes`
+* `QHash<int,Edge*> DiagramWidget::dgwEdges`
+
+
