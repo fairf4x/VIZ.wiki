@@ -1,4 +1,19 @@
 # VIZ documentation
 
-The main class is called `VIZ_mainWindow`.
+The main class is called `VIZ_mainWindow`. In the picture below you can see names of its components. Class of each component is indicated in the legend on the right side. Only class not covered here is `QDomDocument` since it is part of `Qt` library (version 4.4.3).
 
+![Main class schema](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/VIZ_mainWindow_schema.png)
+
+## Convertor class
+
+This class handles all the input/output from/to files. Only output is supported for the PDDL format through methods:
+``
+writeDomainToPDDL
+writeProblemsToPDDL
+``
+In the case of XML both input and output is supported using methods:
+``
+readFromXML
+writeToXML
+``
+The XML format BNF is described in appendix A of the orig[original thesis](https://github.com/fairf4x/VIZ/blob/master/doc/original_czech_thesis.pdf).
