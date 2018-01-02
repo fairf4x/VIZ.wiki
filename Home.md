@@ -54,3 +54,5 @@ The brief description of the events is in the folloving table:
 | DiagramRightClick | not used                               | -                                                        |
 
 ## Data Widget class
+
+This class manages data manipulation. It manipulates content of associated `QDomDocument` instance. That is `definitionDocument`, `actionDocument` or `taskDocument` - depending on the context.
