@@ -32,5 +32,10 @@ The three classes `EditWidget`, `DataWidget` and `DiagramWidget` are providing c
 Interfaces are denoted with numbered arrows in the picture.
 
 ### Interface 1: EditWidget vs. DiagramWidget
-This interface is realized through Qt based _event mechanism_.
+This interface is realized through Qt based _event mechanism_. An event class `DiagramEvent` is declared in `CustomEvents.h`. It is based on `QEvent` class and allows to carry an aditional pieces of information. In particular the `DiagramEvent` object can provide:
+
+* **object ID** (graph/edge identification number) through the method `int DiagramEvent::itemID()`
+* **operation specific data** accessible through the method `QVariant DiagramEvent::data()`
+
+The brief description of the events is in the folloving table:
 
