@@ -60,3 +60,15 @@ This class manages data manipulation. It manipulates content of associated `QDom
 ### Interface 2: EditWidget -> DataWidget
 
 Methods of `DataWidget` called from `EditWidget` are listed in the following table:
+
+| method name            | description                                                      |
+|------------------------|------------------------------------------------------------------|
+| addDataNode            | create new node                                                  |
+| addDataEdge            | create new edge                                                  |
+| delDataNode            | delete existing node                                             |
+| delDataEdge            | delete existing edge                                             |
+| changeNodePos          | change node position coordinates                                 |
+| changeEdgePos          | change edge position coordinates                                 |
+| changeEdgeAssociation  | change ID of node associated with given edge                     |
+| connectEdgeToNode      | add edge ID in the list of edges associated with given node      |
+| disconnectEdgeFromNode | remove edge ID from the list of edges associated with given node |
