@@ -35,7 +35,20 @@ Interfaces are denoted with numbered arrows in the picture.
 This interface is realized through Qt based _event mechanism_. An event class `DiagramEvent` is declared in `CustomEvents.h`. It is based on `QEvent` class and allows to carry an aditional pieces of information. In particular the `DiagramEvent` object can provide:
 
 * **object ID** (graph/edge identification number) through the method `int DiagramEvent::itemID()`
-* **operation specific data** accessible through the method `QVariant DiagramEvent::data()`
+* **event specific data** accessible through the method `QVariant DiagramEvent::data()`
 
 The brief description of the events is in the folloving table:
 
+| event name        | description | event specific data |
+|-------------------|-------------|---------------------|
+| NodeDrag          |             |                     |
+| NodeMoved         |             |                     |
+| EdgeMoved         |             |                     |
+| EdgeDefined       |             |                     |
+| NodeReshaped      |             | -                   |
+| NodeLeftClick     |             | -                   |
+| NodeRightClick    |             | -                   |
+| EdgeLeftClick     |             | -                   |
+| EdgeRightClick    |             | -                   |
+| DiagramLeftClick  |             | position            |
+| DiagramRightClick |             | -                   |
