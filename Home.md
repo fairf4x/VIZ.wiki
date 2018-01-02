@@ -19,7 +19,7 @@ writeToXML
 The XML format is described (as BNF) in appendix A of the [original thesis](https://github.com/fairf4x/VIZ/blob/master/doc/original_czech_thesis.pdf).
 The program does not check XML document semantics.
 
-## Edit Widget
+## Edit Widget classes
 The `EditWidget` class is inherited from the `QGraphicsView` class. Three specialized versions are inherited as indicated in the picture.
  ![Edit Widget inheritance](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/EditWidget_Inheritance.png)
 * `DefinitionEdit` - is specialized to allow design of _domain classes_ and _predicate symbols_ (`definitionEdit` component is instance of this class)
@@ -38,6 +38,7 @@ This interface is realized through Qt based _event mechanism_. An event class `D
 * **event specific data** accessible through the method `QVariant DiagramEvent::data()`
 
 The brief description of the events is in the folloving table:
+
 | event name        | description                            | event specific data                                      |
 |-------------------|----------------------------------------|----------------------------------------------------------|
 | NodeDrag          | node is being moved                    | movement vector                                          |
@@ -51,3 +52,5 @@ The brief description of the events is in the folloving table:
 | EdgeRightClick    | not used                               | -                                                        |
 | DiagramLeftClick  | node defined                           | position                                                 |
 | DiagramRightClick | not used                               | -                                                        |
+
+## Data Widget class
