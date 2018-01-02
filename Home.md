@@ -16,4 +16,7 @@ In the case of XML both input and output is supported using methods:
 readFromXML
 writeToXML
 ``
-The XML format BNF is described in appendix A of the orig[original thesis](https://github.com/fairf4x/VIZ/blob/master/doc/original_czech_thesis.pdf).
+The XML format is described (as BNF) in appendix A of the [original thesis](https://github.com/fairf4x/VIZ/blob/master/doc/original_czech_thesis.pdf).
+The program does not check XML document semantics.
+
+## Edit Widget
