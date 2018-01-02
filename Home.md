@@ -38,17 +38,16 @@ This interface is realized through Qt based _event mechanism_. An event class `D
 * **event specific data** accessible through the method `QVariant DiagramEvent::data()`
 
 The brief description of the events is in the folloving table:
-
-| event name        | description | event specific data |
-|-------------------|-------------|---------------------|
-| NodeDrag          |             |                     |
-| NodeMoved         |             |                     |
-| EdgeMoved         |             |                     |
-| EdgeDefined       |             |                     |
-| NodeReshaped      |             | -                   |
-| NodeLeftClick     |             | -                   |
-| NodeRightClick    |             | -                   |
-| EdgeLeftClick     |             | -                   |
-| EdgeRightClick    |             | -                   |
-| DiagramLeftClick  |             | position            |
-| DiagramRightClick |             | -                   |
+| event name        | description                            | event specific data                                      |
+|-------------------|----------------------------------------|----------------------------------------------------------|
+| NodeDrag          | node is being moved                    | movement vector                                          |
+| NodeMoved         | node move finished                     | movement vector                                          |
+| EdgeMoved         | edge end move finished                 | end spec, movement vector                                |
+| EdgeDefined       | new edge defined                       | start node ID, end node ID, start position, end position |
+| NodeReshaped      | node shape changed (e.g. when renamed) | -                                                        |
+| NodeLeftClick     | node deleted                           | -                                                        |
+| NodeRightClick    | node info request                      | -                                                        |
+| EdgeLeftClick     | edge deleted                           | -                                                        |
+| EdgeRightClick    | not used                               | -                                                        |
+| DiagramLeftClick  | node defined                           | position                                                 |
+| DiagramRightClick | not used                               | -                                                        |
