@@ -30,3 +30,6 @@ The three classes `EditWidget`, `DataWidget` and `DiagramWidget` are providing c
 
 ![MVC](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/MVC_schema.png)
 Interfaces are denoted with numbered arrows in the picture.
+
+### Interface 1: EditWidget vs. DiagramWidget
+This interface is realized through Qt based _event mechanism_. 
