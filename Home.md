@@ -55,7 +55,7 @@ The brief description of the events is in the folloving table:
 
 ## Data Widget class
 
-This class manages data manipulation. It manipulates content of associated `QDomDocument` instance. That is `definitionDocument`, `actionDocument` or `taskDocument` - depending on the context.
+This class manages data manipulation and serves as _Model_. It manipulates content of associated `QDomDocument` instance. That is `definitionDocument`, `actionDocument` or `taskDocument` - depending on the context.
 
 ### Interface 2: EditWidget -> DataWidget
 
@@ -72,3 +72,10 @@ Methods of `DataWidget` called from `EditWidget` are listed in the following tab
 | changeEdgeAssociation  | change ID of node associated with given edge                     |
 | connectEdgeToNode      | add edge ID in the list of edges associated with given node      |
 | disconnectEdgeFromNode | remove edge ID from the list of edges associated with given node |
+
+All the changes should be propagated in the associated _View_ instance which is accessible through private pointer `DataWidget::diagramScene`.
+
+## Diagram Widget class
+
+This class inherits from `QGraphicsScene` and it is an implementation of the _View_. It draws diagrams and allows to export them as `.png` images.
+ 
