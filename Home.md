@@ -20,3 +20,8 @@ The XML format is described (as BNF) in appendix A of the [original thesis](http
 The program does not check XML document semantics.
 
 ## Edit Widget
+The `EditWidget` class is inherited from the `QGraphicsView` class. Three specialized versions are inherited as indicated in the picture.
+ ![Edit Widget inheritance](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/EditWidget_Inheritance.png)
+* `DefinitionEdit` - is specialized to allow design of _domain classes_ and _predicate symbols_ (`definitionEdit` component is instance of this class)
+* `ActionEdit` - enables design of _planning operators_
+* `TaskEdit` - enables design of _planning tasks_
