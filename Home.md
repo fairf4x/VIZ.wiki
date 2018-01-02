@@ -29,7 +29,7 @@ The `EditWidget` class is inherited from the `QGraphicsView` class. Three specia
 The three classes `EditWidget`, `DataWidget` and `DiagramWidget` are providing core functionality. They are designed to follow [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern.
 
 ![MVC](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/MVC_schema.png)
-Interfaces are denoted with numbered arrows in the picture.
+Interfaces are denoted arrows in the picture. Numbers are used in the following text for reference.
 
 ### Interface 1: EditWidget -> DiagramWidget
 This interface is realized through Qt based _event mechanism_. An event class `DiagramEvent` is declared in `CustomEvents.h`. It is based on `QEvent` class and allows to carry an aditional pieces of information. In particular the `DiagramEvent` object can provide:
