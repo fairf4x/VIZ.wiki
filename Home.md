@@ -56,3 +56,7 @@ The brief description of the events is in the folloving table:
 ## Data Widget class
 
 This class manages data manipulation. It manipulates content of associated `QDomDocument` instance. That is `definitionDocument`, `actionDocument` or `taskDocument` - depending on the context.
+
+### Interface 2: EditWidget -> DataWidget
+
+Methods of `DataWidget` called from `EditWidget` are listed in the following table:
