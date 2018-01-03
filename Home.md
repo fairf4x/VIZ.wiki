@@ -86,7 +86,7 @@ Each displayed object has its _unique identifier_ (unique in scope of the diagra
 * `QHash<int,Edge*> DiagramWidget::dgwEdges`
 
 ### Interface 3: DiagramWidget <- EditWidget
-Methods are summarized in the table:
+Methods of `DiagramWidget` called from `EditWidget` (and its children classes) are summarized in the table:
 
 | method name     | description                                                    |
 |-----------------|----------------------------------------------------------------|
@@ -103,4 +103,12 @@ Diagram modes are:
 * _MoveItems_ - process mouse events to move nodes/edges |
 
 ### Interface 4: DiagramWidget <- DataWidget
+Methods of `DiagramWidget` called from `DataWidget` are summarized here:
 
+| method     | description               |
+|------------|---------------------------|
+| addNode    | add node to diagram       |
+| addEdge    | add edge to diagram       |
+| removeNode | remove node with given ID |
+| removeEdge | remove edge with given ID |
+| updateNode | update node with given ID |
