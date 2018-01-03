@@ -90,7 +90,7 @@ Methods are summarized in the table:
 
 | method name     | description                                                    |
 |-----------------|----------------------------------------------------------------|
-| setDiagramMode  | set mode (InsertLine/DetectClick/MoveItems)                    |
+| setDiagramMode  | set mode (_InsertLine_/_DetectClick_/_MoveItems_)                    |
 | setNodeVisible  | show/hide node with given ID                                   |
 | setEdgeVisible  | show/hide edge with given ID                                   |
 | translateEdge   | move start/end of the edge by given vector                     |
@@ -98,9 +98,9 @@ Methods are summarized in the table:
 | collidingNodeID | returns ID of node that is colliding with given edge start/end |
 
 Diagram modes are:
-* InsertLine - process mouse events to add an edge
-* DetectClick - process just mouse clicks
-* MoveItems - process mouse events to move nodes/edges |
+* _InsertLine_ - process mouse events in order to add an edge
+* _DetectClick_ - process just mouse clicks
+* _MoveItems_ - process mouse events to move nodes/edges |
 
 ### Interface 4: DiagramWidget <- DataWidget
 
