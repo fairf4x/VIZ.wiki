@@ -88,5 +88,14 @@ Each displayed object has its _unique identifier_ (unique in scope of the diagra
 ### Interface 3: DiagramWidget <- EditWidget
 Methods are summarized in the table:
 
+| method name     | description                                                                                                                                                                                     |
+|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| setDiagramMode  | set mode (InsertLine/DetectClick/MoveItems) * InsertLine - process mouse events to add an edge * DetectClick - process just mouse clicks * MoveItems - process mouse events to move nodes/edges |
+| setNodeVisible  | show/hide node with given ID                                                                                                                                                                    |
+| setEdgeVisible  | show/hide edge with given ID                                                                                                                                                                    |
+| translateEdge   | move start/end of the edge by given vector                                                                                                                                                      |
+| stickEdgeToNode | move start/end of an edge towards given node                                                                                                                                                    |
+| collidingNodeID | returns ID of node that is colliding with given edge start/end                                                                                                                                  |
+
 ### Interface 4: DiagramWidget <- DataWidget
 
