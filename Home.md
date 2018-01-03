@@ -90,7 +90,10 @@ Methods are summarized in the table:
 
 | method name     | description                                                                                                                                                                                     |
 |-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| setDiagramMode  | set mode (InsertLine/DetectClick/MoveItems) * InsertLine - process mouse events to add an edge * DetectClick - process just mouse clicks * MoveItems - process mouse events to move nodes/edges |
+| setDiagramMode  | set mode (InsertLine/DetectClick/MoveItems)
+* InsertLine - process mouse events to add an edge
+* DetectClick - process just mouse clicks
+* MoveItems - process mouse events to move nodes/edges |
 | setNodeVisible  | show/hide node with given ID                                                                                                                                                                    |
 | setEdgeVisible  | show/hide edge with given ID                                                                                                                                                                    |
 | translateEdge   | move start/end of the edge by given vector                                                                                                                                                      |
