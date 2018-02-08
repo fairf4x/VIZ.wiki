@@ -1,4 +1,10 @@
-The main class is called `VIZ_mainWindow`. In the picture below you can see names of its components. Class of each component is indicated in the legend on the right side. Only class not covered here is `QDomDocument` since it is part of `Qt` library (version 4.4.3).
+The program was originally developped using Qt 4.4.3. In order to facilitate adding new features a new branch ``qt5`` contains code modified for Qt 5.5.1.
+
+
+***
+
+
+The main class is called `VIZ_mainWindow`. In the picture below you can see names of its components. Class of each component is indicated in the legend on the right side. Only class not covered here is `QDomDocument` since it is part of `Qt` library.
 
 ![Main class schema](https://github.com/fairf4x/VIZ/blob/master/doc/images/technical/VIZ_mainWindow_schema.png)
 
